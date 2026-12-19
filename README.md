@@ -15,6 +15,8 @@ The repos here are small teasers: a widget, a graphic, a template. Each shows on
 Something new goes out most weeks. This list keeps itself up to date.
 
 <!-- shipped:start -->
+- **[magic-squares](https://github.com/loitering-llc/magic-squares)**: A puzzle from 1514, worked by a machine. <sub>19 December 2026</sub>
+- **[ship-log](https://github.com/loitering-llc/ship-log)**: What we've shipped, one line at a time. <sub>19 December 2026</sub>
 - **[brb-lab](https://github.com/loitering-llc/brb-lab)**: brb, the open experimental copy — a nostalgic AI instant messenger. Break it on purpose. <sub>30 November 2026</sub>
 <!-- shipped:end -->
 
